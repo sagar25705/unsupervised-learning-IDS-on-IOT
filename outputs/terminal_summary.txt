@@ -1,0 +1,7 @@
+## Model Comparison Table
+
+| Model | Accuracy | Precision | Recall | F1 Score | ROC-AUC |
+|-------|----------|-----------|--------|----------|---------|
+| Isolation Forest | 0.6321 | 0.3957 | 0.7230 | 0.5115 | 0.7410 |
+| One-Class SVM | 0.6368 | 0.4002 | 0.7286 | 0.5166 | 0.7492 |
+| Weighted Ensemble | 0.6419 | 0.4039 | 0.7237 | 0.5185 | 0.7546 |
